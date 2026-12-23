@@ -1,0 +1,93 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("../media/fonts/Manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Literata";
+  src: url("../media/fonts/Literata.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+
+  --color-pale-sky: #c9e0eb;
+  --color-dusty-denim: #7392b5;
+  --color-deep-lilac: #8350c4;
+  --color-midnight-violet: #402b47;
+  --color-shadow-grey: #262423;
+
+  --color-bg: var(--color-shadow-grey);
+  --color-bg-deep: #1a171b;
+  --color-surface: #2b2730;
+  --color-surface-raised: #352e3c;
+  --color-paper: #d8e8ef;
+  --color-ink: var(--color-shadow-grey);
+  --color-heading: #f7f4f0;
+  --color-text: #e3ecf1;
+  --color-text-muted: #a8bccb;
+  --color-text-soft: #c5d5df;
+  --color-primary: var(--color-deep-lilac);
+  --color-primary-hover: #9567d3;
+  --color-primary-press: #6f40aa;
+  --color-primary-soft: rgb(131 80 196 / 18%);
+  --color-border: rgb(201 224 235 / 15%);
+  --color-border-strong: rgb(201 224 235 / 30%);
+  --color-focus: #e2ccff;
+  --color-success: #a8d9bd;
+  --color-success-ink: #173b2b;
+  --color-warning: #edcc91;
+  --color-warning-ink: #483316;
+  --color-danger: #efaab2;
+  --color-danger-strong: #b94f5d;
+  --color-danger-ink: #4d1820;
+
+  --font-display: "Literata", Georgia, "Times New Roman", serif;
+  --font-body: "Manrope", "Segoe UI", Arial, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-2xl: clamp(1.65rem, 3vw, 2.25rem);
+  --text-3xl: clamp(2.2rem, 4.7vw, 3.75rem);
+  --text-4xl: clamp(3rem, 7vw, 6rem);
+  --text-5xl: clamp(3.6rem, 10vw, 8.5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --gutter: clamp(1rem, 4vw, 2.25rem);
+  --container: 78rem;
+  --header-height: 5.1rem;
+  --section-space: clamp(4.25rem, 8vw, 8rem);
+
+  --radius-xs: 0.4rem;
+  --radius-sm: 0.65rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2.2rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 24px 70px rgb(0 0 0 / 28%);
+  --shadow-card: 0 16px 45px rgb(12 9 16 / 34%);
+  --shadow-modal: 0 36px 100px rgb(0 0 0 / 55%);
+  --transition-fast: 160ms cubic-bezier(0.2, 0.7, 0.3, 1);
+  --transition: 240ms cubic-bezier(0.2, 0.7, 0.3, 1);
+  --transition-slow: 600ms cubic-bezier(0.2, 0.7, 0.3, 1);
+  --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-focus);
+}
